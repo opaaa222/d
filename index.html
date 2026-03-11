@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Piece - გამოიცანი პერსონაჟები</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #d32f2f;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        #game-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        #stats {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #1976d2;
+        }
+        #input-box {
+            font-size: 18px;
+            padding: 12px;
+            width: 80%;
+            max-width: 400px;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+            margin-bottom: 30px;
+            outline: none;
+        }
+        #input-box:focus {
+            border-color: #d32f2f;
+        }
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        .character-card {
+            width: 140px;
+            height: 45px;
+            background-color: #e0e0e0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 5px;
+            font-weight: bold;
+            color: transparent; /* ტექსტი იმალება სანამ არ გამოიცნობენ */
+            border: 1px solid #bdbdbd;
+            transition: all 0.3s ease;
+        }
+        .character-card.found {
+            background-color: #4CAF50;
+            color: white;
+            border-color: #388E3C;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="game-container">
+        <h1>გამოიცანი One Piece-ის პერსონაჟები</h1>
+        <p>ჩაწერე პერსონაჟის სახელი ინგლისურად. თუ სწორია, ის ავტომატურად გამოჩნდება!</p>
+        
+        <div id="stats">ნაპოვნია: <span id="score">0</span> / <span id="total">0</span></div>
+        
+        <input type="text" id="input-box" placeholder="მაგ: Luffy, Zoro..." autocomplete="off">
+        
+        <div class="grid" id="grid">
+            </div>
+    </div>
+
+<script src="./app.js"></script>
+
+</body>
+</html>
